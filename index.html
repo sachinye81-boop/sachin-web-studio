@@ -1,285 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sachin Web Studio</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(135deg, #0b1020, #172554, #0b1020);
-background-size: 200% 200%;
-animation: gradientMove 8s ease infinite;
-            font-family: Arial, sans-serif;
-            background: #0b1020;
-            color: white;
-        }
-
-        header {
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #111a30;
-        }
-
-        header h2 {
-            color: #38bdf8;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-        }
-
-        .hero {
-            min-height: 75vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 30px;
-        }
-
-        .hero h1 {
-            font-size: 45px;
-            margin-bottom: 18px;
-        }
-
-        .hero span {
-            color: #38bdf8;
-        }
-
-        .hero p {
-            color: #cbd5e1;
-            font-size: 18px;
-            margin-bottom: 28px;
-        }
-
-        .btn {
-            .btn {
-    transition: 0.3s ease;
-}
-
-a.btn:hover {
-    background-color: white !important;
-    color: black !important;
-    transform: scale(1.1);
-    box-shadow: 0 0 20px #38bdf8;
-}
-.btn:hover {
-    background: white;
-    color: #0b1020;
-    transform: scale(1.08);
-    box-shadow: 0 0 18px #38bdf8;
-}
-            background: #38bdf8;
-            color: #07111f;
-            padding: 13px 25px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 55px 10%;
-            text-align: center;
-        }
-
-        section h2 {
-            color: #38bdf8;
-            margin-bottom: 18px;
-        }
-
-        footer {
-            background: #111a30;
-            padding: 20px;
-            text-align: center;
-            color: #cbd5e1;
-        }
-
-        #services {
-    padding: 60px 10%;
-}
-
-#services p {
-    background: #17243d;
-    padding: 20px;
-    margin: 15px auto;
-    max-width: 500px;
-    border-radius: 12px;
-    border: 1px solid #38bdf8;
-    color: white;
-    font-size: 17px;
-}
-<section id="portfolio">
-    <h2>Our Work</h2>
-
-    <div class="work-card">
-        <h3>Business Website</h3>
-        <p>A modern website for businesses.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Gaming Website</h3>
-        <p>A creative website for gamers.</p>
-    </div>
-
-    #portfolio {
-    padding: 60px 10%;
-}
-
-.work-card {
-    .work-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 25px #38bdf8;
-    transition: 0.3s ease;
-}
-    background: #17243d;
-    border: 1px solid #38bdf8;
-    border-radius: 12px;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 500px;
-}
-
-.work-card h3 {
-    color: #38bdf8;
-    margin-bottom: 12px;
-}
-
-@media(max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            .hero h1 {
-                font-size: 32px;
-            }
-        }
-    @keyframes gradientMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-</style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sachin Web Studio</title>
+  <meta name="description" content="Web design, development and digital services by Sachin Web Studio.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
-
 <body>
-
-<header>
-    <h2>SACHIN WEB STUDIO</h2>
-    <nav>
-        <a href="#team">Team</a>
-        <a href="#why-us">Why Us</a>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header class="topbar"><a class="brand" href="#">Sachin<span>Web Studio</span></a>
+<nav><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><button class="btn ghost" id="loginOpen">Login</button><button class="btn primary" id="signupOpen">Get Started</button></div>
 </header>
-
-<div class="hero" id="home">
-    <h1>We Create <span>Amazing Websites</span></h1>
-    <p>Creative, Modern and Professional Website Design.</p>
-    <a href="#contact" class="btn">Contact Us</a>
-</div>
-
-<section id="portfolio">
-    <h2>Our Work</h2>
-
-    <div class="work-card">
-        <h3>Business Website</h3>
-        <p>A modern website for businesses.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Gaming Website</h3>
-        <p>A creative website for gamers.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Personal Portfolio</h3>
-        <p>A professional personal website.</p>
-    </div>
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">CREATIVE DIGITAL STUDIO</p><h1>Build your ideas<br><span>into reality.</span></h1>
+  <p class="lead">Modern websites, thoughtful design and digital experiences that help your business grow.</p>
+  <div class="hero-actions"><a class="btn primary" href="#contact">Start a project</a><a class="btn ghost" href="#services">Explore services</a></div>
+  <div class="trust"><span>✦ Clean design</span><span>✦ Responsive websites</span><span>✦ Friendly support</span></div></div>
+  <div class="hero-card"><div class="window-dots"><i></i><i></i><i></i></div><div class="mock-label">YOUR NEXT BIG IDEA</div><div class="mock-title">A better<br>digital presence.</div><div class="mock-bar"></div><div class="mock-bar short"></div><div class="mock-grid"><b>01<br><small>Design</small></b><b>02<br><small>Develop</small></b><b>03<br><small>Launch</small></b></div></div>
 </section>
-
-<section id="services">
-    <h2>Our Services</h2>
-    <p>Business Website Design</p>
-    <p>Portfolio Website Design</p>
-    <p>Landing Page Design</p>
-    <p>Modern Responsive Websites</p>
-</section>
-<section id="about">
-    <h2>About Us</h2>
-    <p>Welcome to Sachin Web Studio. We create modern and beautiful websites for businesses and individuals.</p>
-</section>
-
-<section id="reviews">
-    <h2>Customer Reviews</h2>
-
-    <div class="work-card">
-        <h3>Our Promise</h3>
-        <p>We aim to create modern, useful and responsive websites.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Our Goal</h3>
-        <p>Helping businesses build their online presence.</p>
-    </div>
-</section>
-<section id="team">
-    <h2>Meet Our Founder</h2>
-
-    <div class="work-card">
-        <h3>Sachin Saini</h3>
-        <p>Founder of Sachin Web Studio</p>
-        <p>Creative Website Developer</p>
-    </div>
-</section>
-<section id="why-us">
-    <h2>Why Choose Us?</h2>
-
-    <div class="work-card">
-        <h3>Modern Design</h3>
-        <p>We create clean and attractive websites.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Mobile Friendly</h3>
-        <p>Our websites work on mobile and desktop.</p>
-    </div>
-
-    <div class="work-card">
-        <h3>Quality Work</h3>
-        <p>We focus on quality and customer satisfaction.</p>
-    </div>
-</section>
-<section id="contact">
-    <h2>Contact Us</h2>
-    <p>Let's build something amazing together!</p>
-    <p>Email: sachinye81@gmail.com</p>
-    <p>
-  <a href="https://wa.me/919216176970" class="btn">
-    Chat on WhatsApp
-  </a>
-</p>
-</section>
-
-<footer>
-    © 2026 Sachin Web Studio | Designed by Sachin Saini | All Rights Reserved
-</footer>
-
-</body>
-</html>
+<section class="section" id="services"><p class="eyebrow">WHAT WE DO</p><h2>Services built around you</h2><div class="cards">
+<article class="card"><div class="icon">✦</div><h3>Website Development</h3><p>Responsive, fast and modern websites for personal brands and businesses.</p></article>
+<article class="card"><div class="icon">◇</div><h3>UI / Web Design</h3><p>Clear layouts and attractive interfaces designed for real people.</p></article>
+<article class="card"><div class="icon">◈</div><h3>Brand & Graphics</h3><p>Simple visual identity and digital graphics to make your brand memorable.</p></article>
+</div></section>
+<section class="section work" id="work"><p class="eyebrow">OUR APPROACH</p><h2>From first idea to launch</h2><div class="steps"><div><b>01</b><h3>Understand</h3><p>We learn about your goals and audience.</p></div><div><b>02</b><h3>Create</h3><p>We design and build a solution for your needs.</p></div><div><b>03</b><h3>Improve</h3><p>We test, launch and keep making it better.</p></div></div></section>
+<section class="section contact" id="contact"><div><p class="eyebrow">LET'S TALK</p><h2>Have a project in mind?</h2><p>Send a message and tell us what you want to build.</p></div>
+<form id="contactForm" class="form-card"><label>Your name<input name="name" required placeholder="Name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Project details<textarea name="message" rows="4" required placeholder="Tell us about your project"></textarea></label><button class="btn primary" type="submit">Send enquiry</button><p id="contactStatus" class="status"></p></form></section>
+<section class="section assistant"><div><p class="eyebrow">NEED A QUICK ANSWER?</p><h2>Ask our AI assistant</h2><p>Ask about services, websites or how to get started.</p></div><div class="chat-card"><div id="chatLog" class="chat-log"><p class="bot-msg">Hi! I'm the Sachin Web Studio assistant. How can I help?</p></div><form id="chatForm"><input id="chatInput" placeholder="Type your question..." required><button class="btn primary">Send</button></form><small>AI replies require an OpenAI API key configured on the server.</small></div></section>
+</main>
+<footer><a class="brand" href="#">Sachin<span>Web Studio</span></a><p>© <span id="year"></span> Sachin Web Studio. Built with care.</p></footer>
+<div class="modal hidden" id="authModal"><div class="modal-box"><button class="close" id="modalClose">×</button><h2 id="authTitle">Login</h2><form id="authForm"><label>Email<input id="authEmail" type="email" required></label><label>Password<input id="authPassword" type="password" minlength="6" required></label><button class="btn primary full" id="authSubmit">Continue</button><p id="authStatus" class="status"></p></form><small>Real authentication requires your Supabase project URL and anon key in app.js.</small></div></div>
+<script src="app.js"></script>
+</body></html>
